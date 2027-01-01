@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome 2027 | A New Beginning</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<audio id="backgroundMusic" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-toggle" aria-label="Play background music">
+    ♫ PLAY MUSIC
+</button>
+
+
+<!-- CINEMATIC INTRO -->
+
+<div id="introScreen">
+
+    <p class="intro-label">A NEW CHAPTER BEGINS</p>
+
+    <h1 id="countdown">3</h1>
+
+    <p class="intro-subtitle">
+        GET READY FOR SOMETHING BEAUTIFUL
+    </p>
+
+    <button id="skipIntro">SKIP INTRO ↗</button>
+
+</div>
+
+<!-- CELEBRATION SCREEN -->
+
+<div id="celebrationScreen" class="celebration-hidden">
+
+    <div class="celebration-content">
+
+        <p class="eyebrow">A BRAND NEW CHAPTER</p>
+
+        <h1>HAPPY<br><span>NEW YEAR</span></h1>
+
+        <h2>2027 ✨</h2>
+
+        <p>
+            Here's to beautiful beginnings,
+            unforgettable memories and endless possibilities.
+        </p>
+
+        <button id="continueBtn" class="main-button">
+            LET THE MAGIC BEGIN ↗
+        </button>
+
+    </div>
+
+</div>
+
+
+
+    <!-- Background effects -->
+    <canvas id="fireworks"></canvas>
+    <div class="glow"></div>
+
+    <!-- Main website -->
+    <main class="container">
+
+        <div class="top-label">
+            ✦ A LITTLE NEW YEAR SURPRISE ✦
+        </div>
+
+        <section class="hero">
+
+            <p class="eyebrow">THE BEGINNING OF SOMETHING BEAUTIFUL</p>
+
+            <h1>
+                HELLO<br>
+                <span>2027</span>
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <h2>New year. New memories. New possibilities.</h2>
+
+            <p class="description">
+                Another chapter begins. New dreams to chase,
+                new memories to create, and countless reasons to smile.
+            </p>
+
+            <button id="revealBtn" class="main-button">
+                ENTER THE EXPERIENCE <span>↗</span>
+            </button>
+
+        </section>
+
+        <!-- Surprise section -->
+        <section id="surprise" class="surprise hidden">
+
+            <div class="sparkle">✦</div>
+
+            <p class="eyebrow">A MESSAGE FROM THE HEART</p>
+
+            <h2>Here's to <span>YOU.</span></h2>
+
+            <p id="message">
+                May this year bring you happiness,
+                unexpected adventures, beautiful moments
+                and everything your heart wishes for.
+            </p>
+
+            <button id="wishBtn" class="secondary-button">
+                GENERATE A LITTLE WISH ✨
+            </button>
+
+            <p id="wishText" class="wish-text"></p>
+
+            <button id="shareBtn" class="share-button">
+                SHARE THIS MAGIC ↗
+            </button>
+
+        </section>
+
+<!-- MYSTERY GIFT SECTION -->
+
+<section class="gift-section">
+
+    <p class="eyebrow">SOMETHING IS WAITING FOR YOU</p>
+
+    <h2 class="gift-heading">
+        A LITTLE <span>GIFT</span> FOR YOU
+    </h2>
+
+    <p class="gift-description">
+        Every new year deserves a little surprise.
+        Are you ready to discover yours?
+    </p>
+
+    <div class="gift-container" id="giftBox">
+
+        <div class="gift-lid" id="giftLid"></div>
+
+        <div class="gift-body">
+            <div class="gift-ribbon"></div>
+        </div>
+
+        <div class="gift-bow">✦</div>
+
+    </div>
+
+    <button id="openGiftBtn" class="main-button">
+        UNWRAP YOUR SURPRISE 🎁
+    </button>
+
+    <div id="giftMessage" class="gift-message hidden">
+
+        <span class="gift-icon">✨</span>
+
+        <h2>YOU DESERVE THE BEST!</h2>
+
+        <p id="giftText">
+            May your 2027 be filled with endless happiness.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FUN INTERACTION -->
+
+<section class="fun-section">
+
+    <p class="eyebrow">ONE LAST THING...</p>
+
+    <h2>Let's make you <span>SMILE.</span></h2>
+
+    <p id="funText">
+        Click the button. Trust me.
+    </p>
+
+    <button id="funBtn" class="secondary-button">
+        CLICK ME 😎
+    </button>
+
+</section>
+
+<!-- HEARTFELT LETTER -->
+
+<section class="letter-section">
+
+    <p class="eyebrow">A LITTLE SOMETHING SPECIAL</p>
+
+    <h2>A NOTE FOR <span>YOU.</span></h2>
+
+    <p class="letter-description">
+        Some words deserve to be opened slowly.
+    </p>
+
+    <div class="envelope" id="envelope">
+
+        <div class="envelope-paper" id="letterPaper">
+
+            <h3>Dear Friend, ❤️</h3>
+
+            <p>
+                Life is full of unexpected turns,
+                but I hope 2027 brings you more
+                reasons to smile than ever before.
+
+                Keep believing in yourself.
+                Keep chasing your dreams.
+                And never forget how special you are.
+
+                Here's to another beautiful chapter!
+
+                With warm wishes,
+                Your Friend ✨
+            </p>
+
+        </div>
+
+        <div class="envelope-base"></div>
+
+        <div class="envelope-flap"></div>
+
+    </div>
+
+    <button id="letterBtn" class="secondary-button">
+        OPEN YOUR LETTER 💌
+    </button>
+
+</section>
+
+
+
+        <footer>
+            MADE WITH ✦ AND A LITTLE BIT OF MAGIC
+            <span>© 2027</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
